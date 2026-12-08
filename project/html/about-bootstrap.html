@@ -48,9 +48,9 @@
                     <a href="cart-bootstrap.html" aria-label="Cart"><img src="../assets/b124b.svg" alt="Cart"></a>
 
                     <!-- Mobile Menu Toggle Button -->
-                    <button class="btn-icon navbar-toggler d-md-none" type="button"
-                        onclick="document.getElementById('mobileMenu').classList.toggle('d-none')"
-                        aria-controls="mobileMenu" aria-label="Toggle navigation">
+                    <button id="mobileMenuBtn" class="btn-icon navbar-toggler d-md-none" type="button"
+                        onclick="const menu = document.getElementById('mobileMenu'); menu.classList.toggle('d-none'); this.classList.toggle('is-open', !menu.classList.contains('d-none')); this.setAttribute('aria-expanded', String(!menu.classList.contains('d-none')));"
+                        aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation">
                         <span class="navbar-toggler-icon"></span>
                     </button>
                 </div>
