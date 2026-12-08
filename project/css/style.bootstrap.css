@@ -143,13 +143,16 @@ h1 {
     padding: 18px 0 14px;
   }
 
-  .site-nav {
-    padding: 0 8px !important;
-    row-gap: 14px;
+  .site-nav .navbar-toggler.is-open,
+  .site-nav .navbar-toggler:active {
+    background-color: var(--color-primary) !important;
+    border-color: var(--color-primary) !important;
+    box-shadow: none !important;
   }
 
-  .site-nav > .nav-list {
-    display: none !important;
+  .site-nav .navbar-toggler.is-open .navbar-toggler-icon,
+  .site-nav .navbar-toggler:active .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
   }
 
   .icon-nav {
