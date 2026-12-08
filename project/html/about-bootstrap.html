@@ -11,7 +11,17 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
 
     <!-- Forma Custom Stylesheet -->
-    <link rel="stylesheet" href="../css/style.bootstrap.css">
+    <link rel="stylesheet" href="../css/style.bootstrap.css?v=3">
+
+    <!-- Force-hide mobile toggle & dropdown on desktop (768px+) -->
+    <style>
+        @media (min-width: 768px) {
+            .site-nav .navbar-toggler,
+            #mobileMenu {
+                display: none !important;
+            }
+        }
+    </style>
 </head>
 
 <body class="d-flex flex-column min-vh-100">
